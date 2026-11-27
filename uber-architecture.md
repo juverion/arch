@@ -1,4 +1,4 @@
-# Architectural Blueprint: Scalable Real-Time Ridesharing System Design
+# Scalable Real-Time Ridesharing System Design
 
 ## 1. Architectural Overview & System Vision
 
